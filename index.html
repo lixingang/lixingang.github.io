@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="个人博客与学习记录">
+  <title>个人博客</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+      color: #333;
+      background: #f5f6f7;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .site-header {
+      background: #fff;
+      border-bottom: 1px solid #e8e8e8;
+    }
+
+    .header-inner,
+    main,
+    .site-footer {
+      width: min(100% - 36px, 960px);
+      margin: 0 auto;
+    }
+
+    .header-inner {
+      min-height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      color: #333;
+      font-size: 20px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .header-note {
+      color: #888;
+      font-size: 13px;
+    }
+
+    main {
+      min-height: calc(100vh - 124px);
+      padding-top: 40px;
+      padding-bottom: 56px;
+    }
+
+    .intro {
+      margin-bottom: 26px;
+    }
+
+    .intro h1 {
+      margin: 0 0 8px;
+      font-size: 25px;
+      font-weight: 600;
+    }
+
+    .intro p {
+      margin: 0;
+      color: #777;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    .article-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .article {
+      padding: 22px 24px;
+      background: #fff;
+      border: 1px solid #e9e9e9;
+      border-radius: 6px;
+      transition: border-color 160ms ease, transform 160ms ease;
+    }
+
+    .article:hover {
+      border-color: #b8d5ef;
+      transform: translateY(-1px);
+    }
+
+    .article h2 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 500;
+      line-height: 1.6;
+    }
+
+    .article h2 a {
+      color: #2d6ca2;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+
+    .article h2 a:hover {
+      color: #174f7d;
+    }
+
+    .article-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 12px;
+      color: #999;
+      font-size: 13px;
+    }
+
+    .read-link {
+      color: #777;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .read-link:hover {
+      color: #2d6ca2;
+    }
+
+    .site-footer {
+      padding: 18px 0 24px;
+      border-top: 1px solid #e8e8e8;
+      color: #999;
+      font-size: 12px;
+      text-align: center;
+    }
+
+    @media (max-width: 520px) {
+      .header-inner,
+      main,
+      .site-footer {
+        width: min(100% - 28px, 960px);
+      }
+
+      .header-note {
+        font-size: 12px;
+      }
+
+      main {
+        padding-top: 30px;
+      }
+
+      .article {
+        padding: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./">个人博客</a>
+      <span class="header-note">记录学习与思考</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <h1 id="page-title">文章</h1>
+      <p>分享学习笔记、技术探索与实践记录。</p>
+    </section>
+
+    <section class="article-list" aria-label="文章列表">
+      <article class="article">
+        <h2>
+          <a href="content/SAM-MorSP_数学渐进教程_从理解到改进.html" target="_blank" rel="noopener">
+            SAM-MorSP_数学渐进教程_从理解到改进
+          </a>
+        </h2>
+        <div class="article-meta">
+          <span>HTML 教程</span>
+          <a class="read-link" href="content/SAM-MorSP_数学渐进教程_从理解到改进.html" target="_blank" rel="noopener">
+            阅读全文 &rarr;
+          </a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">个人博客</footer>
+</body>
+</html>
